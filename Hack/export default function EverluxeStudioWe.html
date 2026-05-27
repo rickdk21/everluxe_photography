@@ -1,0 +1,173 @@
+export default function EverluxeStudioWebsite() {
+  const gallery = [
+    "Wedding Stories",
+    "Cinematic Portraits",
+    "Travel Photography",
+    "Fashion Shoots",
+    "Events & Concerts",
+    "Drone Cinematics"
+  ];
+
+  const services = [
+    {
+      title: "Wedding Photography",
+      desc: "Cinematic wedding storytelling with premium editing and 4K video coverage."
+    },
+    {
+      title: "Pre-Wedding Shoots",
+      desc: "Creative outdoor and studio pre-wedding shoots with drone coverage."
+    },
+    {
+      title: "Event Coverage",
+      desc: "Professional event photography and videography for concerts, festivals, and parties."
+    },
+    {
+      title: "Fashion & Brand Shoots",
+      desc: "Commercial photography for brands, influencers, and fashion campaigns."
+    }
+  ];
+
+  return (
+    <div className="bg-black text-white min-h-screen font-sans">
+      {/* Hero Section */}
+      <section className="relative h-screen flex flex-col justify-center items-center text-center px-6 bg-gradient-to-b from-black via-gray-900 to-black">
+        <h1 className="text-6xl md:text-8xl font-bold tracking-wide text-yellow-400">
+          EVERLUXE STUDIO
+        </h1>
+        <p className="mt-6 text-xl md:text-2xl text-gray-300 max-w-3xl">
+          Capturing timeless stories through photography & cinematic filmmaking.
+        </p>
+        <div className="mt-10 flex gap-4">
+          <button className="bg-yellow-500 hover:bg-yellow-400 text-black px-8 py-3 rounded-2xl font-semibold shadow-xl transition">
+            Book a Session
+          </button>
+          <button className="border border-yellow-400 text-yellow-400 px-8 py-3 rounded-2xl hover:bg-yellow-400 hover:text-black transition">
+            View Portfolio
+          </button>
+        </div>
+      </section>
+
+      {/* About */}
+      <section className="py-24 px-6 md:px-20 bg-gray-950">
+        <div className="grid md:grid-cols-2 gap-12 items-center">
+          <div>
+            <h2 className="text-5xl font-bold text-yellow-400 mb-6">About Us</h2>
+            <p className="text-gray-300 text-lg leading-relaxed">
+              Everluxe Studio is a premium photography and videography brand specializing in weddings, portraits, fashion, and cinematic storytelling.
+              We create visually stunning experiences that preserve emotions and memories forever.
+            </p>
+          </div>
+          <div className="bg-gray-800 rounded-3xl h-96 flex items-center justify-center text-gray-400 text-2xl shadow-2xl">
+            Studio Showcase Image
+          </div>
+        </div>
+      </section>
+
+      {/* Services */}
+      <section className="py-24 px-6 md:px-20 bg-black">
+        <h2 className="text-5xl font-bold text-center text-yellow-400 mb-16">Our Services</h2>
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          {services.map((service, index) => (
+            <div
+              key={index}
+              className="bg-gray-900 rounded-3xl p-8 shadow-xl hover:scale-105 transition"
+            >
+              <h3 className="text-2xl font-semibold mb-4 text-yellow-300">
+                {service.title}
+              </h3>
+              <p className="text-gray-400 leading-relaxed">{service.desc}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Gallery */}
+      <section className="py-24 px-6 md:px-20 bg-gray-950">
+        <h2 className="text-5xl font-bold text-center text-yellow-400 mb-16">Gallery</h2>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          {gallery.map((item, index) => (
+            <div
+              key={index}
+              className="h-72 bg-gray-800 rounded-3xl flex items-center justify-center text-2xl text-gray-400 hover:scale-105 transition shadow-2xl"
+            >
+              {item}
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Testimonials */}
+      <section className="py-24 px-6 md:px-20 bg-black text-center">
+        <h2 className="text-5xl font-bold text-yellow-400 mb-16">Client Reviews</h2>
+        <div className="grid md:grid-cols-3 gap-8">
+          <div className="bg-gray-900 p-8 rounded-3xl shadow-xl">
+            <p className="text-gray-300 italic">
+              “Absolutely stunning work. They captured our wedding beautifully.”
+            </p>
+            <h4 className="mt-6 text-yellow-300 font-semibold">— Sarah & John</h4>
+          </div>
+          <div className="bg-gray-900 p-8 rounded-3xl shadow-xl">
+            <p className="text-gray-300 italic">
+              “The cinematic video quality was beyond expectations.”
+            </p>
+            <h4 className="mt-6 text-yellow-300 font-semibold">— Daniel Crew</h4>
+          </div>
+          <div className="bg-gray-900 p-8 rounded-3xl shadow-xl">
+            <p className="text-gray-300 italic">
+              “Professional, creative, and very easy to work with.”
+            </p>
+            <h4 className="mt-6 text-yellow-300 font-semibold">— Emily Rose</h4>
+          </div>
+        </div>
+      </section>
+
+      {/* Booking Form */}
+      <section className="py-24 px-6 md:px-20 bg-gray-950">
+        <div className="max-w-4xl mx-auto bg-gray-900 rounded-3xl p-10 shadow-2xl">
+          <h2 className="text-5xl font-bold text-yellow-400 mb-10 text-center">
+            Book Your Shoot
+          </h2>
+          <form className="grid gap-6">
+            <input
+              type="text"
+              placeholder="Full Name"
+              className="bg-black border border-gray-700 rounded-xl p-4 outline-none"
+            />
+            <input
+              type="email"
+              placeholder="Email Address"
+              className="bg-black border border-gray-700 rounded-xl p-4 outline-none"
+            />
+            <input
+              type="tel"
+              placeholder="Phone Number"
+              className="bg-black border border-gray-700 rounded-xl p-4 outline-none"
+            />
+            <textarea
+              placeholder="Tell us about your project..."
+              rows="5"
+              className="bg-black border border-gray-700 rounded-xl p-4 outline-none"
+            ></textarea>
+            <button className="bg-yellow-500 hover:bg-yellow-400 text-black font-bold py-4 rounded-2xl transition">
+              Submit Booking
+            </button>
+          </form>
+        </div>
+      </section>
+
+      {/* Contact */}
+      <section className="py-20 text-center bg-black border-t border-gray-800">
+        <h2 className="text-4xl font-bold text-yellow-400 mb-6">Contact Us</h2>
+        <p className="text-gray-300 text-lg">📍 Assam & Meghalaya</p>
+        <p className="text-gray-300 text-lg mt-2">📞 +91 9362048009</p>
+        <p className="text-gray-300 text-lg mt-2">✉️ hrickchdkhar@gmail.com</p>
+
+        <div className="mt-10 flex justify-center gap-6 text-gray-400">
+          <span>Instagram</span>
+          <span>Facebook</span>
+          <span>YouTube</span>
+        </div>
+      </section>
+    </div>
+  );
+}

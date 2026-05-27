@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Everluxe Studio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        background-color: #000000;
+      }
+      .glass-card {
+        background: rgba(15, 23, 42, 0.85);
+        backdrop-filter: blur(14px);
+      }
+    </style>
+  </head>
+  <body class="font-sans text-white bg-black">
+    <main class="min-h-screen">
+      <section class="relative h-screen flex flex-col justify-center items-center text-center px-6 bg-gradient-to-b from-black via-slate-900 to-black">
+        <div class="absolute inset-0 overflow-hidden">
+          <div class="absolute -top-24 left-1/2 w-72 h-72 rounded-full bg-yellow-500/10 blur-3xl"></div>
+          <div class="absolute bottom-10 right-10 w-64 h-64 rounded-full bg-blue-500/10 blur-3xl"></div>
+        </div>
+        <div class="relative z-10 max-w-5xl">
+          <h1 class="text-5xl md:text-7xl font-black tracking-tight text-yellow-400">
+            EVERLUXE STUDIO
+          </h1>
+          <p class="mt-6 text-lg md:text-2xl text-slate-300 max-w-3xl mx-auto leading-relaxed">
+            Capturing timeless stories through photography and cinematic filmmaking.
+          </p>
+          <div class="mt-10 flex flex-col sm:flex-row justify-center gap-4">
+            <a href="#booking" class="inline-flex items-center justify-center bg-yellow-500 hover:bg-yellow-400 text-black px-8 py-3 rounded-2xl font-semibold shadow-xl transition">
+              Book a Session
+            </a>
+            <a href="#gallery" class="inline-flex items-center justify-center border border-yellow-400 text-yellow-400 px-8 py-3 rounded-2xl hover:bg-yellow-400 hover:text-black transition">
+              View Portfolio
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="py-24 px-6 md:px-20 bg-slate-950">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div>
+            <h2 class="text-4xl md:text-5xl font-bold text-yellow-400 mb-6">
+              About Us
+            </h2>
+            <p class="text-slate-300 text-lg leading-relaxed">
+              Everluxe Studio is a premium photography and videography brand specializing in weddings, portraits, fashion, and cinematic storytelling. We create visually stunning experiences that preserve emotions and memories forever.
+            </p>
+          </div>
+          <div class="glass-card rounded-[2rem] h-96 flex items-center justify-center text-slate-300 text-2xl shadow-2xl border border-white/10">
+            Studio Showcase Image
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="py-24 px-6 md:px-20 bg-black">
+        <h2 class="text-4xl md:text-5xl font-bold text-center text-yellow-400 mb-16">
+          Our Services
+        </h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <article class="glass-card rounded-[2rem] p-8 shadow-xl hover:scale-[1.02] transition">
+            <h3 class="text-2xl font-semibold mb-4 text-yellow-300">
+              Wedding Photography
+            </h3>
+            <p class="text-slate-400 leading-relaxed">
+              Cinematic wedding storytelling with premium editing and 4K video coverage.
+            </p>
+          </article>
+          <article class="glass-card rounded-[2rem] p-8 shadow-xl hover:scale-[1.02] transition">
+            <h3 class="text-2xl font-semibold mb-4 text-yellow-300">
+              Pre-Wedding Shoots
+            </h3>
+            <p class="text-slate-400 leading-relaxed">
+              Creative outdoor and studio pre-wedding shoots with drone coverage.
+            </p>
+          </article>
+          <article class="glass-card rounded-[2rem] p-8 shadow-xl hover:scale-[1.02] transition">
+            <h3 class="text-2xl font-semibold mb-4 text-yellow-300">
+              Event Coverage
+            </h3>
+            <p class="text-slate-400 leading-relaxed">
+              Professional event photography and videography for concerts, festivals, and parties.
+            </p>
+          </article>
+          <article class="glass-card rounded-[2rem] p-8 shadow-xl hover:scale-[1.02] transition">
+            <h3 class="text-2xl font-semibold mb-4 text-yellow-300">
+              Fashion & Brand Shoots
+            </h3>
+            <p class="text-slate-400 leading-relaxed">
+              Commercial photography for brands, influencers, and fashion campaigns.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="gallery" class="py-24 px-6 md:px-20 bg-slate-950">
+        <h2 class="text-4xl md:text-5xl font-bold text-center text-yellow-400 mb-16">
+          Gallery
+        </h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div class="h-72 glass-card rounded-[2rem] flex items-center justify-center text-2xl text-slate-300 shadow-2xl border border-white/10">
+            Wedding Stories
+          </div>
+          <div class="h-72 glass-card rounded-[2rem] flex items-center justify-center text-2xl text-slate-300 shadow-2xl border border-white/10">
+            Cinematic Portraits
+          </div>
+          <div class="h-72 glass-card rounded-[2rem] flex items-center justify-center text-2xl text-slate-300 shadow-2xl border border-white/10">
+            Travel Photography
+          </div>
+          <div class="h-72 glass-card rounded-[2rem] flex items-center justify-center text-2xl text-slate-300 shadow-2xl border border-white/10">
+            Fashion Shoots
+          </div>
+          <div class="h-72 glass-card rounded-[2rem] flex items-center justify-center text-2xl text-slate-300 shadow-2xl border border-white/10">
+            Events & Concerts
+          </div>
+          <div class="h-72 glass-card rounded-[2rem] flex items-center justify-center text-2xl text-slate-300 shadow-2xl border border-white/10">
+            Drone Cinematics
+          </div>
+        </div>
+      </section>
+
+      <section class="py-24 px-6 md:px-20 bg-black text-center">
+        <h2 class="text-4xl md:text-5xl font-bold text-yellow-400 mb-16">
+          Client Reviews
+        </h2>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="glass-card rounded-[2rem] p-8 shadow-xl border border-white/10">
+            <p class="text-slate-300 italic">
+              “Absolutely stunning work. They captured our wedding beautifully.”
+            </p>
+            <h4 class="mt-6 text-yellow-300 font-semibold">
+              — Sarah & John
+            </h4>
+          </div>
+          <div class="glass-card rounded-[2rem] p-8 shadow-xl border border-white/10">
+            <p class="text-slate-300 italic">
+              “The cinematic video quality was beyond expectations.”
+            </p>
+            <h4 class="mt-6 text-yellow-300 font-semibold">
+              — Daniel Crew
+            </h4>
+          </div>
+          <div class="glass-card rounded-[2rem] p-8 shadow-xl border border-white/10">
+            <p class="text-slate-300 italic">
+              “Professional, creative, and very easy to work with.”
+            </p>
+            <h4 class="mt-6 text-yellow-300 font-semibold">
+              — Emily Rose
+            </h4>
+          </div>
+        </div>
+      </section>
+
+      <section id="booking" class="py-24 px-6 md:px-20 bg-slate-950">
+        <div class="max-w-4xl mx-auto glass-card rounded-[2rem] p-10 shadow-2xl border border-white/10">
+          <h2 class="text-4xl md:text-5xl font-bold text-yellow-400 mb-10 text-center">
+            Book Your Shoot
+          </h2>
+          <form class="grid gap-6">
+            <input type="text" placeholder="Full Name" class="bg-black border border-slate-700 rounded-xl p-4 outline-none text-white" />
+            <input type="email" placeholder="Email Address" class="bg-black border border-slate-700 rounded-xl p-4 outline-none text-white" />
+            <input type="tel" placeholder="Phone Number" class="bg-black border border-slate-700 rounded-xl p-4 outline-none text-white" />
+            <textarea placeholder="Tell us about your project..." rows="5" class="bg-black border border-slate-700 rounded-xl p-4 outline-none text-white"></textarea>
+            <button type="submit" class="bg-yellow-500 hover:bg-yellow-400 text-black font-bold py-4 rounded-2xl transition">
+              Submit Booking
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <section class="py-20 text-center bg-black border-t border-slate-800">
+        <h2 class="text-3xl md:text-4xl font-bold text-yellow-400 mb-6">
+          Contact Us
+        </h2>
+        <p class="text-slate-300 text-lg">📍 Assam & Meghalaya</p>
+        <p class="text-slate-300 text-lg mt-2">📞 +91 9362048009</p>
+        <p class="text-slate-300 text-lg mt-2">✉️ hrickchdkhar@gmail.com</p>
+        <div class="mt-10 flex flex-col sm:flex-row justify-center gap-6 text-slate-400">
+          <span>Instagram</span>
+          <span>Facebook</span>
+          <span>YouTube</span>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
